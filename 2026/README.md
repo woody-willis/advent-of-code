@@ -11,10 +11,9 @@ cargo run
 The starter program is in `src/main.rs`. Add day-specific binaries under
 `src/bin/` as the puzzles are released.
 
-Day 1 has separate binaries for each part. Put your puzzle input in
-`data/day-1/input.txt` (relative to this folder), then run either part with:
+For Day 1, put your puzzle input in `data/day-1/input.txt` (relative to this
+folder), then run Part 1 with:
 
 ```sh
-cargo run --bin day-1/part-1
-cargo run --bin day-1/part-2
+cargo run --bin day-1-part-1
 ```
