@@ -5,6 +5,9 @@ My solutions for Advent of Code events.
 The table below will be updated regularly and automatically, however, solutions may not be posted until a few days after the corresponding day.
 
 <!--- advent_readme_stars table --->
+
+<!--- advent_readme_stars table --->
+
 ## 2025 Results
 
 | Day | Part 1 | Part 2 |
@@ -21,7 +24,6 @@ The table below will be updated regularly and automatically, however, solutions 
 | [Day 10](https://adventofcode.com/2025/day/10) | ⭐ | ⭐ |
 | [Day 11](https://adventofcode.com/2025/day/11) | ⭐ | ⭐ |
 | [Day 12](https://adventofcode.com/2025/day/12) | ⭐ | ⭐ |
-<!--- advent_readme_stars table --->
 
 ## 2024 Results
 
