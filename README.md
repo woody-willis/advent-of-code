@@ -13,6 +13,8 @@ The table below will be updated regularly and automatically, however, solutions 
 | [Day 2](https://adventofcode.com/2026/day/2) | ⭐ | ⭐ |
 | [Day 3](https://adventofcode.com/2026/day/3) | ⭐ | ⭐ |
 | [Day 4](https://adventofcode.com/2026/day/4) | ⭐ | ⭐ |
+| [Day 5](https://adventofcode.com/2026/day/5) | ⭐ | ⭐ |
+| [Day 6](https://adventofcode.com/2026/day/6) | ⭐ | ⭐ |
 <!--- advent_readme_stars table --->
 
 ## 2025 Results
