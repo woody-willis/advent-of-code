@@ -1,5 +1,5 @@
 use std::fs;
-use z3::{ Config, Context, SatResult, Solver, ast::Real };
+use z3::{ SatResult, Solver, ast::Real };
 use std::collections::BTreeSet;
 
 fn main() {
