@@ -6,6 +6,7 @@ edition = "2024"
 [dependencies]
 itertools = "0.15.0"
 recursive = "0.1.1"
+z3 = "0.25.0"
 
 [[bin]]
 name = "day-1-part-1"
@@ -48,3 +49,10 @@ path = "src/bin/day-6/part-1.rs"
 [[bin]]
 name = "day-6-part-2"
 path = "src/bin/day-6/part-2.rs"
+
+[[bin]]
+name = "day-7-part-1"
+path = "src/bin/day-7/part-1.rs"
+[[bin]]
+name = "day-7-part-2"
+path = "src/bin/day-7/part-2.rs"
